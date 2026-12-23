@@ -114,7 +114,7 @@ Each synthetic strategy folder contains:
 - `performance.png`: gross/net wealth and drawdown;
 - a short written report.
 
-The FRED trend study can be run using the committed macro proxy extract.
+`results/fred-trend/` contains a separate study based on the public macro proxies.
 
 ## Data boundaries
 
