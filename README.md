@@ -140,3 +140,7 @@ A production study still needs:
 - borrow availability, recalls and hard-to-borrow fees;
 - futures contracts, rolls, margin, collateral yield and exchange calendars;
 - a frozen research protocol before examining final holdout results.
+
+See [model_math.md](docs/model_math.md) for the equations and
+[results_interpretation.md](docs/results_interpretation.md) for a restrained reading of
+the generated output.
